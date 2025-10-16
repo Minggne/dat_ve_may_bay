@@ -1,0 +1,6 @@
+Duong_Duc_Manh         106222222        22/10/2003          0971393945       Da_Nang
+Dao_Van_Minh           106222223        26/10/2003          0971581347       Dak_Lak
+Nguyen_Van_A           106210244        22/05/2002          0987122454       Ha_Noi
+Nguyen_Thi_B           106210247        11/04/2000          0916236323       TP_HCM
+Duong_Van_Quan         106210255        28/03/2003          0965743211       Ha_Noi
+Nguyen_Dinh_Trong      107218240        11/03/1999          0982721849       Da_Nang 

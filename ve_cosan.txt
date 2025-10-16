@@ -1,0 +1,6 @@
+106      Thuong     Dao_Van_Minh         VietNam_Airline    14h              Da_Nang         TP_HCM
+107      Thuong     Duong_Duc_Manh       VietNam_Airline    16h              Da_Nang         Ha_Noi  
+108      Thuong     Nguyen_Van_A         VietNam_Airline    20h              Ha_Noi          TP_HCM
+109      Thuong     Nguyen_Thi_B         VietNam_Airline    8h               Ha_Noi          Da_Nang
+110      ThuongGia  Duong_Van_Quan       VietJet            14h              TP_HCM          Ha_Noi
+110      ThuongGia  Nguyen_Dinh_Trong    VietJet            20h              Ha_Noi          Da_Nang
